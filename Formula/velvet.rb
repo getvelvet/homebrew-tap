@@ -5,7 +5,7 @@
 class Velvet < Formula
   desc "Headless media streaming brain with Wasm providers and optical-aware ranking"
   homepage "https://getvelvet.tv"
-  version "0.3.0"
+  version "0.4.0"
   license "AGPL-3.0-only"
 
   livecheck do
@@ -16,25 +16,25 @@ class Velvet < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.3.0/velvet-brain-aarch64-apple-darwin.tar.gz"
-      sha256 "717f5280508eb15a2ef81c923c5871932c39c75cc553ef69ebbcd0ca8e6470dc"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.4.0/velvet-brain-aarch64-apple-darwin.tar.gz"
+      sha256 "e9d556413893d7e31212bddfc16248388feca2881ae5145f6e54c1fb339d4c0f"
     end
 
     on_intel do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.3.0/velvet-brain-x86_64-apple-darwin.tar.gz"
-      sha256 "6aa9ebe540770dc14d2b225e22db6da503a50edf84dc62e18d1b1e7cda902b18"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.4.0/velvet-brain-x86_64-apple-darwin.tar.gz"
+      sha256 "f474a38921b2fd33c2a42fce78d74313a2b634143c77622c58a02c5f8ad0153f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.3.0/velvet-brain-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0565b57e69d48025396d7177d168873081e474b346f14f060c9d915c85820dc9"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.4.0/velvet-brain-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9e47df4614273ff6f0effa81b532d46e07d8f63e48d73da2f1d2ba2d227d8ad8"
     end
 
     on_intel do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.3.0/velvet-brain-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "df417e6724b75b54b88c10c871a5670104c19a65cd24d301aa7bcca756fb3dbe"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.4.0/velvet-brain-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c0d045b50a3d33fbbb781c549c70ba72f7b632282cfdb057e9157ac3a651d7a0"
     end
   end
 
