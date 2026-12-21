@@ -1,3 +1,11 @@
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/getvelvet/velvet/master/assets/brand/velvet-lockup-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/getvelvet/velvet/master/assets/brand/velvet-lockup-light.svg">
+    <img alt="Velvet" src="https://raw.githubusercontent.com/getvelvet/velvet/master/assets/brand/velvet-lockup-light.svg" width="200">
+  </picture>
+</h1>
+
 # Velvet Homebrew Tap
 
 Official Homebrew tap for [Velvet](https://getvelvet.tv) (`velvet-brain` for macOS and Linux, `arm64` and `x86_64`).
