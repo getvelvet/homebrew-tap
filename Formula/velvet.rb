@@ -5,7 +5,7 @@
 class Velvet < Formula
   desc "Headless media streaming brain with Wasm providers and optical-aware ranking"
   homepage "https://getvelvet.tv"
-  version "0.7.0"
+  version "0.8.0"
   license "AGPL-3.0-only"
 
   livecheck do
@@ -16,25 +16,25 @@ class Velvet < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.7.0/velvet-brain-aarch64-apple-darwin.tar.gz"
-      sha256 "12585dd181ae72324be4fd3a7d92c37f1f5b179cbec9050c375c6e6d0e8b775a"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.8.0/velvet-brain-aarch64-apple-darwin.tar.gz"
+      sha256 "567860a1d2c56ea52d824bf69d2042707e81125019c9c16a796d5608bffac0aa"
     end
 
     on_intel do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.7.0/velvet-brain-x86_64-apple-darwin.tar.gz"
-      sha256 "a03963cdcd05e9057f6ca42abc65c1ff1b251e491390e1992dc2ff6725a7f5f4"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.8.0/velvet-brain-x86_64-apple-darwin.tar.gz"
+      sha256 "95f11d8d4bc3a4e328e8235e9cf4b4383588c46048b6d7a15bf883da02659cbe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.7.0/velvet-brain-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a9df1158c2484709552154cb5dea9ade1190e8e29632f937540d5c373b91800c"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.8.0/velvet-brain-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c9878ecb164011a4fed55c357c9e3d69349784969b491b8994d9ec2aa2244def"
     end
 
     on_intel do
-      url "https://github.com/getvelvet/velvet/releases/download/v0.7.0/velvet-brain-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "769995c800de174fc81375d6f89c467a9cb6d85e4faa99f1b01754c34bd3e845"
+      url "https://github.com/getvelvet/velvet/releases/download/v0.8.0/velvet-brain-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fd99890d1da31c51a1c30fe8ee43d7329f3516dd9ecccfc379a1cb969baf1a89"
     end
   end
 
@@ -43,7 +43,7 @@ class Velvet < Formula
     bin.install_symlink bin/"velvet-brain" => "velvet"
     (pkgshare/"plugins").install Dir["plugins/*.component.wasm"]
     pkgshare.install "velvet.example.toml", "LICENSE", "LICENSE-MIT",
-                     "THIRD_PARTY_NOTICES.md", "GOOSE-LICENSE"
+                     "THIRD_PARTY_NOTICES.md"
   end
 
   def post_install
